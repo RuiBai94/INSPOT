@@ -1,0 +1,16 @@
+{
+  "applicationVersion": "4.0.0",
+  "folders": [
+    {
+      "id": "FOLDER_ROOT",
+      "name": "Poster Design",
+      "children": [
+        {
+          "id": "FOLDER_CHILD",
+          "name": "Swiss Typography",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

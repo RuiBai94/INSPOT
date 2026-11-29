@@ -1,0 +1,7 @@
+# Add this block to ~/.codex/config.toml
+[mcp_servers.inspot]
+command = "/Users/<YOUR_USERNAME>/Library/Application Support/INSPOT/bin/inspo-agent"
+args = ["mcp"]
+
+# Optional: add "--read-only" to args to hard-lock Codex to read-only mode even if Write Access is enabled in Settings.
+# args = ["mcp", "--read-only"]

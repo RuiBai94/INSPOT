@@ -1,0 +1,21 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+Packages/*/.build/
+Shelf.app
+site/node_modules/
+site/.next/
+
+# Never commit extension signing material
+ChromeExtension.pem
+*.crx
+build/
+*.app
+.DS_Store
+scripts/ext-test/node_modules/
+.build/
+DerivedData/
+*.zip

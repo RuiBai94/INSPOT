@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>INSPOT</title>
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; }
+    body {
+      margin: 0;
+      width: 280px;
+      padding: 14px;
+      background: #f5f5f7;
+      color: #1c1c1e;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #1c1c1e; color: #f5f5f7; }
+      .card { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.1); }
+      select { background: #2c2c2e; color: #f5f5f7; border-color: rgba(255,255,255,0.15); }
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand { font-size: 15px; font-weight: 600; }
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: #8e8e93;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff3b30;
+    }
+    .dot.ok { background: #34c759; }
+    .card {
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    label { display: block; font-size: 11px; color: #8e8e93; margin-bottom: 4px; }
+    select {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.14);
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    button.primary {
+      width: 100%;
+      padding: 9px 12px;
+      border: none;
+      border-radius: 9px;
+      background: #007aff;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary:hover { background: #0066d6; }
+    button.primary:disabled { opacity: 0.5; cursor: default; }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+    .hint {
+      font-size: 12px;
+      color: #8e8e93;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand" style="display:flex;align-items:center;gap:7px;">
+      <img src="icon-48.png" alt="INSPOT" width="20" height="20" style="border-radius:5px;">
+      <span>INSPOT</span>
+    </div>
+    <div class="status">
+      <span id="dot" class="dot"></span>
+      <span id="statusText">检测中…</span>
+    </div>
+  </div>
+
+  <div id="siteCard" class="card hidden">
+    <button id="saveSiteBtn" class="primary">保存当前网站到灵感站</button>
+  </div>
+
+
+  <div id="tipCard" class="card">
+    <p class="hint">在任意网页直接拖拽图片到鼠标旁的分类卡片，或右键图片/页面进行高清收集与网站收藏。</p>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <span>网页拖拽收集面板</span>
+      <input id="dragToggle" type="checkbox" checked>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

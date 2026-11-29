@@ -1,0 +1,4 @@
+// INSPOT Open-Source Public Edition (INSPOT)
+// Zero video-download features, clean public bundle identifier.
+INSPOT_BUNDLE_ID = app.inspot.INSPOT
+SWIFT_ACTIVE_COMPILATION_CONDITIONS =

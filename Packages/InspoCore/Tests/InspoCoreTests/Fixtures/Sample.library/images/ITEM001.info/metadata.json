@@ -1,0 +1,17 @@
+{
+  "id": "ITEM001",
+  "name": "Swiss Grid Poster",
+  "ext": "png",
+  "tags": ["poster", "grid"],
+  "folders": ["FOLDER_CHILD"],
+  "url": "https://www.behance.net/gallery/12345/Swiss",
+  "annotation": "Great typography reference",
+  "star": 5,
+  "width": 1200,
+  "height": 1600,
+  "isDeleted": false,
+  "palettes": [
+    {"color": [255, 0, 128], "ratio": 55.2},
+    {"color": [16, 32, 64], "ratio": 25.0}
+  ]
+}

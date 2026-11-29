@@ -1,0 +1,10 @@
+{
+  "id": "ITEM002",
+  "name": "Minimal Icon",
+  "ext": "svg",
+  "tags": ["icon"],
+  "folders": ["FOLDER_ROOT"],
+  "url": "https://www.pinterest.com/pin/999/",
+  "star": 3,
+  "isDeleted": false
+}

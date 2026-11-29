@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inspot": {
+      "command": "/Users/<YOUR_USERNAME>/Library/Application Support/INSPOT/bin/inspo-agent",
+      "args": ["mcp"]
+    }
+  }
+}
